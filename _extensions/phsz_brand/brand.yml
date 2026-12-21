@@ -1,0 +1,101 @@
+meta:
+  name: Pädagogische Hochschule Schwyz
+  link: https://www.phsz.ch
+
+color:
+  palette:
+    # Grundfarben: 100–20 % und Schriftton
+    organisation: "#F04B5A"
+    organisation-80: "#F36F7B"
+    organisation-60: "#F6939C"
+    organisation-40: "#F9B7BD"
+    organisation-20: "#FCDBDE"
+    organisation-schrift: "#E60F1E"
+    ausbildung: "#6EBEE6"
+    ausbildung-80: "#8BCBEB"
+    ausbildung-60: "#A8D8F0"
+    ausbildung-40: "#C5E5F5"
+    ausbildung-20: "#E2F2FA"
+    ausbildung-schrift: "#00A0D7"
+    weiterbildung: "#9BCD78"
+    weiterbildung-80: "#AFD793"
+    weiterbildung-60: "#C3E1AE"
+    weiterbildung-40: "#D7EBC9"
+    weiterbildung-20: "#EBF5E4"
+    weiterbildung-schrift: "#64B42D"
+    forschung: "#FFB45F"
+    forschung-80: "#FFC37F"
+    forschung-60: "#FFD29F"
+    forschung-40: "#FFE1BF"
+    forschung-20: "#FFF0DF"
+    forschung-schrift: "#F08723"
+    # Ergänzungsfarben
+    violett: "#AA87CD"
+    violett-80: "#BB9FD7"
+    violett-60: "#CCB7E1"
+    violett-40: "#DDCFEB"
+    violett-20: "#EEE7F5"
+    violett-schrift: "#8241B9"
+    tuerkis: "#5FC8B9"
+    tuerkis-80: "#7FD3C7"
+    tuerkis-60: "#9FDED5"
+    tuerkis-40: "#BFE9E3"
+    tuerkis-20: "#DFF4F1"
+    tuerkis-schrift: "#00A091"
+    # Grautöne
+    grau-4: "#F5F0EB"
+    grau-10: "#EBE6E1"
+    grau-20: "#D7D2CD"
+    grau-30: "#C3BEB9"
+    grau-40: "#AAA5A0"
+    grau-50: "#96918C"
+    grau-60: "#827D78"
+    grau-70: "#69645F"
+    grau-80: "#55504B"
+    grau-90: "#3C3732"
+    weiss: "#FFFFFF"
+
+  background: weiss
+  foreground: grau-90
+  primary: weiterbildung-schrift
+  secondary: grau-70
+  success: weiterbildung
+  info: ausbildung
+  warning: forschung
+  danger: organisation
+  light: grau-4
+  dark: grau-90
+
+# Logo: Datei neben _brand.yml ablegen und Zeilen aktivieren
+# logo:
+#   images:
+#     phsz:
+#       path: logo-phsz.svg
+#       alt: Pädagogische Hochschule Schwyz
+#   medium: phsz
+
+typography:
+  fonts:
+    - family: Arial
+      source: system
+  base:
+    family: Arial
+    line-height: 1.45
+  headings:
+    family: Arial
+    weight: 700
+    color: weiterbildung-schrift
+  link:
+    color: grau-90
+    decoration: underline
+  monospace-block:
+    background-color: grau-4
+
+defaults:
+  bootstrap:
+    defaults:
+      callout-color-note: "#6EBEE6"       # ausbildung (Blau)
+      callout-color-tip: "#9BCD78"     # weiterbildung (Grün)
+      callout-color-important: "#AA87CD"  # violett
+      callout-color-warning: "#FFB45F"    # forschung (Orange)
+      callout-color-caution: "#F04B5A"    # organisation (Rot)

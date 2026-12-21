@@ -1,0 +1,9 @@
+title: PHSZ Quarto Brand
+author: Flavian Imlig
+version: 0.1.0
+quarto-required: ">=1.10.0"
+contributes:
+  metadata:
+    project:
+      brand: brand.yml
+
