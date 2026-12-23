@@ -1,6 +1,7 @@
 meta:
-  name: Pädagogische Hochschule Schwyz
-  link: https://www.phsz.ch
+  name: Quarto Brand Pädagogische Hochschule Schwyz
+  links:
+    github: https://github.com/flavianimlig/phsz_brand
 
 color:
   palette:
